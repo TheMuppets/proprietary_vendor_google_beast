@@ -26,7 +26,6 @@ PRODUCT_PACKAGES += \
     libplayreadymediadrmplugin \
     libsecmem \
     libtee_load_video_fw \
-    libteec \
     droidlogic-res \
     droidlogic \
     manifest_android.hardware.drm@1.4-service.playready.xml \
