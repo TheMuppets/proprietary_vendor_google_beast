@@ -4,68 +4,8 @@
 
 soong_namespace {
     imports: [
-        "device/amlogic/gx-common/compat/drm",
         "vendor/amlogic/gx-common",
     ],
-}
-
-cc_prebuilt_library_shared {
-    name: "libamavutils",
-    owner: "google",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm: {
-            srcs: [
-                "proprietary/vendor/lib/libamavutils.so",
-            ],
-            shared_libs: [
-                "libutils",
-                "libcutils",
-                "libbinder",
-                "liblog",
-                "libui",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "32",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "liboemcrypto_vendor",
-    owner: "google",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm: {
-            srcs: [
-                "proprietary/vendor/lib/liboemcrypto_vendor.so",
-            ],
-            shared_libs: [
-                "liblog",
-                "libcrypto",
-                "libcutils",
-                "libutils",
-                "libz",
-                "libteec",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "32",
-    prefer: true,
-    soc_specific: true,
 }
 
 cc_prebuilt_library_shared {
@@ -123,38 +63,6 @@ cc_prebuilt_library_shared {
                 "libbinder",
                 "libhidlmemory",
                 "android.hardware.drm@1.4",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "32",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "libsecmem",
-    owner: "google",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm: {
-            srcs: [
-                "proprietary/vendor/lib/libsecmem.so",
-            ],
-            shared_libs: [
-                "libsecmem_shim",
-                "liblog",
-                "libamavutils",
-                "libcrypto",
-                "libcutils",
-                "libutils",
-                "libz",
-                "libteec",
                 "libc++",
                 "libc",
                 "libm",
