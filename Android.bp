@@ -4,6 +4,7 @@
 
 soong_namespace {
     imports: [
+        "device/amlogic/gx-common/compat/drm",
         "vendor/amlogic/gx-common",
     ],
 }
@@ -38,7 +39,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "liboemcrypto",
+    name: "liboemcrypto_vendor",
     owner: "google",
     strip: {
         none: true,
@@ -46,7 +47,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "proprietary/vendor/lib/liboemcrypto.so",
+                "proprietary/vendor/lib/liboemcrypto_vendor.so",
             ],
             shared_libs: [
                 "liblog",
@@ -146,6 +147,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib/libsecmem.so",
             ],
             shared_libs: [
+                "libsecmem_shim",
                 "liblog",
                 "libamavutils",
                 "libcrypto",

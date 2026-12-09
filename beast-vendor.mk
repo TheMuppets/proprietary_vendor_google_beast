@@ -21,7 +21,7 @@ PRODUCT_COPY_FILES += \
 
 PRODUCT_PACKAGES += \
     libamavutils \
-    liboemcrypto \
+    liboemcrypto_vendor \
     libplayready \
     libplayreadymediadrmplugin \
     libsecmem \
